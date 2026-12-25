@@ -1,0 +1,10 @@
+streamlit
+langchain-groq
+fastembed
+python-dotenv
+langchain-community
+langchain-text-splitters
+faiss-cpu
+pypdf
+rank-bm25
+flashrank

@@ -1,0 +1,4 @@
+[
+  {"question": "REPLACE: a question about your PDF", "expected_text": "REPLACE: exact short phrase from the PDF that answers it"},
+  {"question": "How many casual leaves does an employee get?", "expected_text": "REPLACE: copy the phrase from your policy PDF"}
+]
